@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Broche';
+  src: url('/fonts/broche/BrocheCut-qZ8wr.otf') format('opentype'),
+    url('/fonts/broche/BrocheCut-VGgwZ.ttf') format('truetype'),
+    url('/fonts/broche/BrocheCut-VGgwZ.woff2') format('woff2'),
+    url('/fonts/broche/BrocheCut-VGgwZ.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+.element {
+  padding: 10px;
+  margin: 10px;
+  box-sizing: border-box;
+}
+
+.font-broche {
+  font-family: 'Broche', 'Arial Narrow', Arial, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 4vw;
+  }
+}
